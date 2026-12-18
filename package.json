@@ -1,0 +1,19 @@
+{
+  "name": "code-editor",
+  "private": true,
+  "packageManager": "pnpm@12.16.1",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "turbo run dev --env-mode=loose",
+    "dev:web": "pnpm --filter @code-editor/editor dev:web",
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "check": "pnpm typecheck"
+  },
+  "devDependencies": {
+    "turbo": "^2.8.0",
+    "typescript": "~5.9.3"
+  }
+}
