@@ -1,0 +1,31 @@
+[workspace]
+members = [
+    "apps/editor/src-tauri",
+    "packages/agent-core",
+    "packages/agent-manager",
+    "packages/agent-registry",
+    "packages/agent-transport",
+    "packages/agent-adapters/*",
+    "packages/storage",
+]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[workspace.dependencies]
+agent-core = { path = "packages/agent-core" }
+agent-manager = { path = "packages/agent-manager" }
+agent-registry = { path = "packages/agent-registry" }
+agent-transport = { path = "packages/agent-transport" }
+agent-adapter-acp = { path = "packages/agent-adapters/acp" }
+agent-adapter-terminal = { path = "packages/agent-adapters/terminal" }
+storage = { path = "packages/storage" }
+
+agent-client-protocol = { version = "5", features = ["process"] }
+serde = { version = "1", features = ["derive"] }
+tauri = "2"
+tauri-build = "2"
+tokio = { version = "1", features = ["io-util", "macros", "process", "rt-multi-thread", "sync"] }
