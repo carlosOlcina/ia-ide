@@ -9,8 +9,11 @@
     "dev": "turbo run dev --env-mode=loose",
     "dev:web": "pnpm --filter @code-editor/editor dev:web",
     "build": "turbo run build",
+    "build:desktop": "pnpm --filter @code-editor/editor tauri build",
     "typecheck": "turbo run typecheck",
-    "check": "pnpm typecheck"
+    "check:rust": "cargo check --workspace",
+    "check": "pnpm typecheck && pnpm check:rust",
+    "format:rust": "cargo fmt --all"
   },
   "devDependencies": {
     "turbo": "^2.8.0",

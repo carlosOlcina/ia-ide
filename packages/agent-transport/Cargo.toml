@@ -1,0 +1,8 @@
+[package]
+name = "agent-transport"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+tokio.workspace = true
